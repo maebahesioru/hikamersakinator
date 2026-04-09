@@ -1,0 +1,95 @@
+/* Twinkle animation for stars */
+@keyframes twinklePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.twinkle {
+  animation-name: twinklePulse;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+/* Position helpers (5% steps) */
+.left-0 { left: 0%; }
+.left-5 { left: 5%; }
+.left-10 { left: 10%; }
+.left-15 { left: 15%; }
+.left-20 { left: 20%; }
+.left-25 { left: 25%; }
+.left-30 { left: 30%; }
+.left-35 { left: 35%; }
+.left-40 { left: 40%; }
+.left-45 { left: 45%; }
+.left-50 { left: 50%; }
+.left-55 { left: 55%; }
+.left-60 { left: 60%; }
+.left-65 { left: 65%; }
+.left-70 { left: 70%; }
+.left-75 { left: 75%; }
+.left-80 { left: 80%; }
+.left-85 { left: 85%; }
+.left-90 { left: 90%; }
+.left-95 { left: 95%; }
+
+.top-0 { top: 0%; }
+.top-5 { top: 5%; }
+.top-10 { top: 10%; }
+.top-15 { top: 15%; }
+.top-20 { top: 20%; }
+.top-25 { top: 25%; }
+.top-30 { top: 30%; }
+.top-35 { top: 35%; }
+.top-40 { top: 40%; }
+.top-45 { top: 45%; }
+.top-50 { top: 50%; }
+.top-55 { top: 55%; }
+.top-60 { top: 60%; }
+.top-65 { top: 65%; }
+.top-70 { top: 70%; }
+.top-75 { top: 75%; }
+.top-80 { top: 80%; }
+.top-85 { top: 85%; }
+.top-90 { top: 90%; }
+.top-95 { top: 95%; }
+
+/* Animation delay helpers */
+.ad-0 { animation-delay: 0s; }
+.ad-02 { animation-delay: 0.2s; }
+.ad-04 { animation-delay: 0.4s; }
+.ad-05 { animation-delay: 0.5s; }
+.ad-10 { animation-delay: 1s; }
+.ad-15 { animation-delay: 1.5s; }
+.ad-20 { animation-delay: 2s; }
+.ad-25 { animation-delay: 2.5s; }
+.ad-30 { animation-delay: 3s; }
+
+/* Animation duration helpers */
+.du-20 { animation-duration: 2s; }
+.du-25 { animation-duration: 2.5s; }
+.du-30 { animation-duration: 3s; }
+.du-35 { animation-duration: 3.5s; }
+.du-40 { animation-duration: 4s; }
+
+/* Width helpers for progress bar (5% steps) */
+.w-pct-0 { width: 0%; }
+.w-pct-5 { width: 5%; }
+.w-pct-10 { width: 10%; }
+.w-pct-15 { width: 15%; }
+.w-pct-20 { width: 20%; }
+.w-pct-25 { width: 25%; }
+.w-pct-30 { width: 30%; }
+.w-pct-35 { width: 35%; }
+.w-pct-40 { width: 40%; }
+.w-pct-45 { width: 45%; }
+.w-pct-50 { width: 50%; }
+.w-pct-55 { width: 55%; }
+.w-pct-60 { width: 60%; }
+.w-pct-65 { width: 65%; }
+.w-pct-70 { width: 70%; }
+.w-pct-75 { width: 75%; }
+.w-pct-80 { width: 80%; }
+.w-pct-85 { width: 85%; }
+.w-pct-90 { width: 90%; }
+.w-pct-95 { width: 95%; }
+.w-pct-100 { width: 100%; }

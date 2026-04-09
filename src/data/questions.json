@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "q1",
+    "text": "その人は今も活動していますか？",
+    "category": "activity",
+    "attribute": "isActive"
+  },
+  {
+    "id": "q2",
+    "text": "その人はヒカマーですか？",
+    "category": "social",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q3",
+    "text": "その人は凍結経験がありますか？",
+    "category": "history",
+    "attribute": "hasSuspension"
+  },
+  {
+    "id": "q4",
+    "text": "その人はYouTubeアカウントを持っていますか？",
+    "category": "social",
+    "attribute": "hasYoutube"
+  },
+  {
+    "id": "q7",
+    "text": "その人は関東地方に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q8",
+    "text": "その人のXフォロワーは1000人を超えていますか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q9",
+    "text": "その人は北海道に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q10",
+    "text": "その人は関西地方に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q11",
+    "text": "その人のXフォロワーは5000人を超えていますか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q12",
+    "text": "その人は2020年代前半からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q13",
+    "text": "その人は2024年以降にヒカマーになりましたか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q14",
+    "text": "その人は特別な特徴やエピソードで知られていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q15",
+    "text": "その人はイベントの開催者や共同開催者ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q16",
+    "text": "その人は冷笑系ヒカマーですか？",
+    "category": "social",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q17",
+    "text": "その人はツイ廃界隈とも関わりがありますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q18",
+    "text": "その人は沖縄県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q19",
+    "text": "その人は京都府に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q20",
+    "text": "その人は栃木県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q21",
+    "text": "その人のXフォロワーは1000人未満ですか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q22",
+    "text": "その人は2022年からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q23",
+    "text": "その人は2025年にヒカマーになりましたか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q24",
+    "text": "その人はネタツイをメインにしていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q25",
+    "text": "その人は特定の人物を界隈に呼び込んだことで知られていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q26",
+    "text": "その人は九州地方に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q27",
+    "text": "その人は中部地方に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q28",
+    "text": "その人は隠れヒカマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q29",
+    "text": "その人は音楽に関連していますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q30",
+    "text": "その人は女性ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q31",
+    "text": "その人は感情的になると物を壊すなど暴れることがありますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q32",
+    "text": "その人のXフォロワーは500人未満ですか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q33",
+    "text": "その人は2025年以降にヒカマーになりましたか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q34",
+    "text": "その人は小学生の頃からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q35",
+    "text": "その人のXフォロワーは1500人を超えていますか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q36",
+    "text": "その人は東北地方に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q37",
+    "text": "その人は沖縄県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q38",
+    "text": "その人は納豆系ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q39",
+    "text": "その人はアイコンがわかりやすく優しいですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q40",
+    "text": "その人はやさしい一般人でありたいと思っていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q41",
+    "text": "その人はぴろんで抜いた狂人ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q42",
+    "text": "その人はネタツイをよくしていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q43",
+    "text": "その人のXフォロワーは400人未満ですか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q44",
+    "text": "その人は2022年以前からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q45",
+    "text": "その人のXフォロワーは250人未満ですか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q46",
+    "text": "その人は熊本県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q47",
+    "text": "その人は埼玉県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q48",
+    "text": "その人は愛知県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q49",
+    "text": "その人のXフォロワーは7000人を超えていますか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q50",
+    "text": "その人のXフォロワーは4000人を超えていますか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q51",
+    "text": "その人は小学生の頃からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q52",
+    "text": "その人は2024年以降にヒカマーになりましたか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q53",
+    "text": "その人は下ネタ関連の投稿をしますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q54",
+    "text": "その人はガジェット好きですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q55",
+    "text": "その人はスプラトゥーンのアイコンを使っていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q56",
+    "text": "その人は滋賀県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q57",
+    "text": "その人は富山県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q58",
+    "text": "その人は1ヶ月前からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q59",
+    "text": "その人は2年前からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q60",
+    "text": "その人はロマーと言われやすいですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q61",
+    "text": "その人は五香たかねを最推ししていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q62",
+    "text": "その人はヤママーズをNukeしたことがありますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q63",
+    "text": "その人はエロゲマニアですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q64",
+    "text": "その人は千葉県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q65",
+    "text": "その人は音ゲーマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q66",
+    "text": "その人は2025年8月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q67",
+    "text": "その人は2025年4月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q68",
+    "text": "その人はイラストを定期的に描いていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q69",
+    "text": "その人は北海道に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q70",
+    "text": "その人はアルカイダーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q71",
+    "text": "その人は2023年8月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q72",
+    "text": "その人は6000人以上のフォロワーがいますか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q73",
+    "text": "その人ははやおマー第3位ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q74",
+    "text": "その人はアルティメットヒカボトマー廃ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q75",
+    "text": "その人は栃木県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q76",
+    "text": "その人は2025年7月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q77",
+    "text": "その人はnils_omniaの偽垢を作りましたか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q78",
+    "text": "その人は現在引退していますか？",
+    "category": "activity",
+    "attribute": "isActive"
+  },
+  {
+    "id": "q79",
+    "text": "その人は8回以上凍結されたことがありますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q80",
+    "text": "その人はV叩きマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q81",
+    "text": "その人はタグ荒らしマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q82",
+    "text": "その人は2025年3月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q83",
+    "text": "その人は垢売りヒカマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q84",
+    "text": "その人は2025年2月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q85",
+    "text": "その人は鍵垢のみで活動していますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q86",
+    "text": "その人は引退マーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q87",
+    "text": "その人は冷笑系ヒカマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q88",
+    "text": "その人は「ツキってヒカマー」という呼び方で有名ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q89",
+    "text": "その人は2024年8月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q90",
+    "text": "その人は2000人以上のフォロワーがいますか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q91",
+    "text": "その人はマスガキですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q92",
+    "text": "その人は「Pixivの新しい順」という冷笑の創設者ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q93",
+    "text": "その人は痴漢界隈に関わっていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q94",
+    "text": "その人は2025年10月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q95",
+    "text": "その人のXフォロワー数は460人ですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q96",
+    "text": "その人は福岡県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q97",
+    "text": "その人はツイ廃ヒカマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q98",
+    "text": "その人は発達障害ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q99",
+    "text": "その人は4回凍結されたことがありますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q100",
+    "text": "その人は2024年からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q101",
+    "text": "その人は東京都在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q102",
+    "text": "その人は現在ヒカマーではありませんか？",
+    "category": "activity",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q103",
+    "text": "その人のXフォロワー数は約1300人ですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q104",
+    "text": "その人は成人ヒカマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q105",
+    "text": "その人は三重県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q106",
+    "text": "その人は神奈川県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q107",
+    "text": "その人のXフォロワー数は1500人以上ですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q108",
+    "text": "その人のXフォロワー数は400人台ですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q109",
+    "text": "その人は2023年からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q110",
+    "text": "その人は2025年8月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q111",
+    "text": "その人はアホという特徴がありますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q112",
+    "text": "その人はラーメン好きですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q113",
+    "text": "その人は多趣味ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q114",
+    "text": "その人はネオナチホムラ県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q115",
+    "text": "その人は大分県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q116",
+    "text": "その人は2022年冬からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q117",
+    "text": "その人は8月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q118",
+    "text": "その人は小5からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q119",
+    "text": "その人のXフォロワー数は200人超えですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q120",
+    "text": "その人のXフォロワー数は144人超えですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q121",
+    "text": "その人のXフォロワー数は264人超えですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q122",
+    "text": "その人のXフォロワー数は過去に1000人を超えていましたか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q123",
+    "text": "その人は昔荒らしまくっていましたか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q124",
+    "text": "その人は音ゲーをしていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q125",
+    "text": "その人はヒカルに詐欺師呼ばわりして晒されましたか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q126",
+    "text": "その人は初代デスマンメディアbot運営者ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q127",
+    "text": "その人の特徴は「ちんこ」ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q128",
+    "text": "その人は現在活動していませんか？",
+    "category": "activity",
+    "attribute": "isActive"
+  },
+  {
+    "id": "q129",
+    "text": "その人は愛知県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q130",
+    "text": "その人は千葉県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q131",
+    "text": "その人は2025年2月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q132",
+    "text": "その人は2025年1月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q133",
+    "text": "その人のXフォロワー数は3500人以上ですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q134",
+    "text": "その人のXフォロワー数は1300人くらいですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q135",
+    "text": "その人はおぜう派幹部ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q136",
+    "text": "その人は昔IRIAMで荒らしをしていましたか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q137",
+    "text": "その人は勉強垢ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q138",
+    "text": "その人はとある好きですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q139",
+    "text": "その人の特徴は「蟹」ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q140",
+    "text": "その人は私用のTikTokアカウントを持っていますか？",
+    "category": "social",
+    "attribute": "hasTiktok"
+  },
+  {
+    "id": "q141",
+    "text": "その人は私用のInstagramアカウントを持っていますか？",
+    "category": "social",
+    "attribute": "hasInstagram"
+  },
+  {
+    "id": "q142",
+    "text": "その人は熊本県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q143",
+    "text": "その人は2021年からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q144",
+    "text": "その人はAeを割ったことがありますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q145",
+    "text": "その人は勇志国際高等学校の卒業生ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q146",
+    "text": "その人は幽霊光淫の作者ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q147",
+    "text": "その人は音作者ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q148",
+    "text": "その人は2023年12月からヒカマーですか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q149",
+    "text": "その人のXフォロワー数は835人くらいですか？",
+    "category": "followers",
+    "attribute": "followers"
+  },
+  {
+    "id": "q150",
+    "text": "その人はブルアカユーザーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q151",
+    "text": "その人は徳島県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q152",
+    "text": "その人は愛知県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q153",
+    "text": "その人は鹿児島県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q154",
+    "text": "その人は生物ヒカマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q155",
+    "text": "その人はヒカフワアンチですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q156",
+    "text": "その人は小説を書いていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q157",
+    "text": "その人は凍結を4回経験していますか？",
+    "category": "history",
+    "attribute": "hasSuspension"
+  },
+  {
+    "id": "q158",
+    "text": "その人のXフォロワー数は3000人を超えていますか？",
+    "category": "social",
+    "attribute": "followers"
+  },
+  {
+    "id": "q159",
+    "text": "その人は2025年8月からヒカマーになりましたか？",
+    "category": "history",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q160",
+    "text": "その人は文化継承ヒカマーですか？",
+    "category": "features",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q161",
+    "text": "その人は創作ヒカマーですか？",
+    "category": "features",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q162",
+    "text": "その人はヒカフワネタをよくしますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q163",
+    "text": "その人はあまりmania投稿をしていませんか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q164",
+    "text": "その人は自称善良納豆マーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q165",
+    "text": "その人はヒカマニ文化のオワコン化を恐れていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q166",
+    "text": "その人は最強系ヒカマーですか？",
+    "category": "hikamer_type",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q167",
+    "text": "その人は三重県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q168",
+    "text": "その人は兵庫県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q169",
+    "text": "その人は広島県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q170",
+    "text": "その人は2025年7月からヒカマーですか？",
+    "category": "timeline",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q171",
+    "text": "その人は2025年5月からヒカマーですか？",
+    "category": "timeline",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q172",
+    "text": "その人は2025年1月からヒカマーですか？",
+    "category": "timeline",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q173",
+    "text": "その人は滅多にツイートしませんか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q174",
+    "text": "その人はKYbotですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q175",
+    "text": "その人はフブキアンチですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q176",
+    "text": "その人はすこん部の擬態をしていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q177",
+    "text": "その人は中立ヒカマーですか？",
+    "category": "hikamer_type",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q178",
+    "text": "その人は新潟県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q179",
+    "text": "その人は神奈川県在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q180",
+    "text": "その人は北海道在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q181",
+    "text": "その人は京都府在住ですか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q182",
+    "text": "その人は2025年4月からヒカマーですか？",
+    "category": "timeline",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q183",
+    "text": "その人は2024年5月からヒカマーですか？",
+    "category": "timeline",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q184",
+    "text": "その人はドンブラを見てませんか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q185",
+    "text": "その人は空気マーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q186",
+    "text": "その人は日曜日始まったbotの運営ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q187",
+    "text": "その人は淫夢厨ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q188",
+    "text": "その人は和歌山県在住ですか？",
+    "category": "prefecture",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q189",
+    "text": "その人は千葉県在住ですか？",
+    "category": "prefecture",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q190",
+    "text": "その人は2025年8月からヒカマーですか？",
+    "category": "hikamerSince",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q191",
+    "text": "その人は2021年4月からヒカマーですか？",
+    "category": "hikamerSince",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q192",
+    "text": "その人はブルアカ民ヒカマーですか？",
+    "category": "isHikamer",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q193",
+    "text": "その人は自称善良系ヒカマーですか？",
+    "category": "isHikamer",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q194",
+    "text": "その人はうんちっちがお気に入りですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q195",
+    "text": "その人は納豆ご飯午後の紅茶漬けマニアですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q196",
+    "text": "その人はちいかわよく知らないですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q197",
+    "text": "その人は料理作るの好きですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q198",
+    "text": "その人は呪術廻戦ファンですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q199",
+    "text": "その人は政治系によくいますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q200",
+    "text": "その人はごみひかまーですか？",
+    "category": "isHikamer",
+    "attribute": "isHikamer"
+  },
+  {
+    "id": "q201",
+    "text": "その人はごみですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q202",
+    "text": "その人は福岡県在住ですか？",
+    "category": "prefecture",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q203",
+    "text": "その人は2025年7月からヒカマーですか？",
+    "category": "hikamerSince",
+    "attribute": "hikamerSince"
+  },
+  {
+    "id": "q204",
+    "text": "その人は反ヒカですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q205",
+    "text": "その人はホロライブ好きですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q206",
+    "text": "その人は荒らしですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q207",
+    "text": "その人はにゃんこ大戦争をやっていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q208",
+    "text": "その人はボトマーですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q209",
+    "text": "その人は東北地方に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q210",
+    "text": "その人はマイクラ鯖界隈で有名ですか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q211",
+    "text": "その人は空気読めない人として知られていますか？",
+    "category": "features",
+    "attribute": "features"
+  },
+  {
+    "id": "q212",
+    "text": "その人は小学生ですか？",
+    "category": "personal",
+    "attribute": "features"
+  },
+  {
+    "id": "q213",
+    "text": "その人は石川県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q214",
+    "text": "その人は愛知県に住んでいますか？",
+    "category": "location",
+    "attribute": "prefecture"
+  },
+  {
+    "id": "q215",
+    "text": "その人はネタツイが滑ることで有名ですか？",
+    "category": "activity",
+    "attribute": "features"
+  },
+  {
+    "id": "q216",
+    "text": "その人は居場所がないと言われていますか？",
+    "category": "personal",
+    "attribute": "features"
+  },
+  {
+    "id": "q217",
+    "text": "その人は魔人を自称していますか？",
+    "category": "personal",
+    "attribute": "features"
+  },
+  {
+    "id": "q218",
+    "text": "その人は2020年からヒカマーですか？",
+    "category": "timeline",
+    "attribute": "hikamerSince"
+  }
+]

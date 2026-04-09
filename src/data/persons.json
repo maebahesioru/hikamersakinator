@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "jujika",
+    "name": "十字架",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "北海道",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年4月",
+      "followers": "3000人超え",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["マニアスプレッダーのミッドナイトサンデー共同開催者"]
+    }
+  },
+  {
+    "id": "nicotintv",
+    "name": "ニコチンTV",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "関東（推定）",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2020年2月",
+      "followers": "8000人超え",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["ヒカマーの王", "マニアスプレッダーのサンサンサンデー開催者"]
+    }
+  },
+  {
+    "id": "kouheitv",
+    "name": "KＯ U HＥITV",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "埼玉県",
+      "isHikamer": false,
+      "hasSuspension": false,
+      "hikamerSince": "2021年12月",
+      "followers": "200人超え",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["ヒカキッズ", "ダウン症"]
+    }
+  },
+  {
+    "id": "cloud",
+    "name": "クラウド",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "関東（推定）",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2024年9月",
+      "followers": "700人超え",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["後藤ひとりのコスプレ"]
+    }
+  },
+  {
+    "id": "ahomani",
+    "name": "あほまに",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "大阪府",
+      "isHikamer": true,
+      "hasSuspension": null,
+      "hikamerSince": "2023年6月",
+      "followers": "600人超え",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["児相に連れて行かれた過去がある", "かつて彼女がいた"]
+    }
+  },
+  {
+    "id": "mame",
+    "name": "まめ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "不明",
+      "isHikamer": "冷笑系ヒカマー",
+      "hasSuspension": null,
+      "hikamerSince": "2024年3月",
+      "followers": "400人超え",
+      "hasYoutube": null,
+      "hasTiktok": null,
+      "hasInstagram": null,
+      "features": ["ネオナチミドリをヒカマー界隈に呼び込んだ人物"]
+    }
+  },
+  {
+    "id": "dainipponteikoku_mania",
+    "name": "大日本帝国_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "関東",
+      "isHikamer": "ツイ廃兼ヒカマーである",
+      "hasSuspension": null,
+      "hikamerSince": "2024年6月",
+      "followers": "4000人超え",
+      "hasYoutube": null,
+      "hasTiktok": null,
+      "hasInstagram": null,
+      "features": ["ツイ廃界隈、ヒカマー界隈どちらとも仲の良いヒカマー"]
+    }
+  },
+  {
+    "id": "yukio_mania",
+    "name": "ゆきお_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "沖縄県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2022年9月",
+      "followers": "766人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["利己主義者"]
+    }
+  },
+  {
+    "id": "comyusho_mania",
+    "name": "コミュ障_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "京都府",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年8月",
+      "followers": "800後半",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["ネタツイメイン"]
+    }
+  },
+  {
+    "id": "yamamoto_taro_mania",
+    "name": "山本太郎_Mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "栃木県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年3月",
+      "followers": "733人",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["アルカイダ"]
+    }
+  },
+  {
+    "id": "smiledrulkin",
+    "name": "スマイヅルキン",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "福岡県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年10月",
+      "followers": "100前半",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["アルカイダ"]
+    }
+  },
+  {
+    "id": "sakudora",
+    "name": "さくどら",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "愛知県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "小4の時から",
+      "followers": "1950人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["隠れヒカマー"]
+    }
+  },
+  {
+    "id": "kakup_symbols",
+    "name": "核P☯✡☭あ✝ॐ☪☸",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "熊本県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2024年6月",
+      "followers": "800人",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["音楽"]
+    }
+  },
+  {
+    "id": "funded_mania",
+    "name": "ふぁんでっど_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2021年",
+      "followers": "450人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["女"]
+    }
+  },
+  {
+    "id": "awaawa_mania",
+    "name": "あわあわ_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年9月",
+      "followers": "600人",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["嫌なことがあると物を壊す等暴れる"]
+    }
+  },
+  {
+    "id": "futasan_mania",
+    "name": "ふたさん_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "熊本県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年6月",
+      "followers": "約500人",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["アイコンがわかりやすく優しい"]
+    }
+  },
+  {
+    "id": "fatality",
+    "name": "ﾌｧﾀﾘﾃｨ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "岩手県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "3年前",
+      "followers": "383人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["やさしい一般人でありたい"]
+    }
+  },
+  {
+    "id": "doraemon_stew_mania",
+    "name": "どらえもんシチューマニア",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "沖縄県",
+      "isHikamer": false,
+      "hasSuspension": false,
+      "hikamerSince": "2025年10月",
+      "followers": "300人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["納豆系"]
+    }
+  },
+  {
+    "id": "tsukinokemono",
+    "name": "つきのけもの",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "神奈川県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年4月",
+      "followers": "1150人以上",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["ぴろんで抜いた狂人"]
+    }
+  },
+  {
+    "id": "cannot_answer_that_question",
+    "name": "その質問についてはお答えできません",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年10月",
+      "followers": "200人前半",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["ネタツイよくしてる"]
+    }
+  },
+  {
+    "id": "saenskin_god",
+    "name": "SAENSキンの神(SAENSキンbot)",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "熊本県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2022年",
+      "followers": "7700人",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["SAENSキン", "下ネタ発言集投稿者"]
+    }
+  },
+  {
+    "id": "alex",
+    "name": "ALEX",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "大阪府",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "小二",
+      "followers": "177人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["ハイパーボッ！年齢とストファイ"]
+    }
+  },
+  {
+    "id": "sorainu_mania",
+    "name": "/･᷅･᷄\\୭そらいぬ_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "大阪府",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "3年前",
+      "followers": "4500人以上",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["ガジェ好き"]
+    }
+  },
+  {
+    "id": "ridoa",
+    "name": "りどあ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "愛知県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2024年4月",
+      "followers": "2400人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["スプラのアイコン"]
+    }
+  },
+  {
+    "id": "gamer_akuma_hakase2",
+    "name": "ゲーマー悪魔博士2",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "埼玉県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年5月",
+      "followers": "300人",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["ブレインノットすき"]
+    }
+  },
+  {
+    "id": "shibaguchi_mar",
+    "name": "戦車に突撃して討死する柴口マー",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2年前",
+      "followers": "1032人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["ロマーとか言われやすい", "最推しは五香たかね"]
+    }
+  },
+  {
+    "id": "val_mani",
+    "name": "ヴァルマニ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "滋賀県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "1ヶ月前",
+      "followers": "105人",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["ヤママーズを4回Nuke"]
+    }
+  },
+  {
+    "id": "kurara_mania",
+    "name": "kurara_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "富山県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年10月",
+      "followers": "100人くらい",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["エロゲマニア"]
+    }
+  },
+  {
+    "id": "shark_mania",
+    "name": "Shark_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "千葉県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年8月",
+      "followers": "600人弱",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["音ゲーマー"]
+    }
+  },
+  {
+    "id": "ryuringin_inaba",
+    "name": "琉鈴院 イナバ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "静岡県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年4月",
+      "followers": 600,
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["イラストを定期的に描いてる"]
+    }
+  },
+  {
+    "id": "bunse_mania",
+    "name": "文セ_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "北海道",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2023年8月",
+      "followers": 6400,
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["アルカイダー"]
+    }
+  },
+  {
+    "id": "trinison",
+    "name": "トリニソン✯",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "静岡県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "不明",
+      "followers": "800人ぐらい",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["はやおマー第3位", "アルティメットヒカボトマー廃"]
+    }
+  },
+  {
+    "id": "nisegawa",
+    "name": "偽川",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "栃木県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年7月",
+      "followers": "270人くらい",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["nils_omniaの偽垢(共有垢)作った"]
+    }
+  },
+  {
+    "id": "hakkyou_tv",
+    "name": "発狂TV",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "千葉県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年3月",
+      "followers": "最大1000人超え",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["音ゲーマー", "V叩きマー", "タグ荒らしマー", "8回凍結経験"]
+    }
+  },
+  {
+    "id": "souchou_mania",
+    "name": "早朝_mania",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "不明",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年2月",
+      "followers": "800人超え",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["垢売りヒカマー", "音ゲーマー", "鍵垢のみ活動中"]
+    }
+  },
+  {
+    "id": "tsuki",
+    "name": "ツキ",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "不明",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2024年8月",
+      "followers": "最大2300人超え",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["引退マー", "冷笑系ヒカマー", "「ツキってヒカマー」という呼び方で有名", "鍵垢のみ活動中"]
+    }
+  },
+  {
+    "id": "hotguy_mania",
+    "name": "ホットガイ_mania",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "不明",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年",
+      "followers": "1000人超え",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["マスガキ", "「Pixivの新しい順」という冷笑の創設者", "痴漢界隈"]
+    }
+  },
+  {
+    "name": "尿道_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "北海道",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年10月",
+      "followers": "460人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": []
+    }
+  },
+  {
+    "name": "ヤズーキン",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "福岡県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2024年",
+      "followers": "不明",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["ツイ廃ヒカマー", "発達障害", "凍結4回"]
+    }
+  },
+  {
+    "id": "neonachi_midori",
+    "name": "ネオナチミドリ",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "東京都",
+      "isHikamer": false,
+      "hasSuspension": true,
+      "hikamerSince": "不明",
+      "followers": "約1300人",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["成人ヒカマー"]
+    }
+  },
+  {
+    "id": "mineinenshu_inshu_mania",
+    "name": "未成年飲酒❌_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "三重県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2023年",
+      "followers": 1500,
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["アホ", "ラーメン好き"]
+    }
+  },
+  {
+    "id": "yato_mani",
+    "name": "やとマニ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "神奈川県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年8月",
+      "followers": 400,
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["多趣味"]
+    }
+  },
+  {
+    "id": "r_mar",
+    "name": "Rマー",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "ネオナチホムラ県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2022年冬",
+      "followers": 200,
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["昔は荒らしまくってた"]
+    }
+  },
+  {
+    "id": "jiyushi",
+    "name": "痔油脂(ぢゆし)",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "大分県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "8月",
+      "followers": 144,
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["音ゲーをしてる"]
+    }
+  },
+  {
+    "id": "nichijou_mania",
+    "name": "日常_mania",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "不明",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2022年4月",
+      "followers": "1000人超え",
+      "hasYoutube": true,
+      "hasTiktok": "不明",
+      "hasInstagram": "不明",
+      "features": ["ヒカルのみそきん100円でも買わない発言にブチギレ詐欺師呼ばわりして本人に晒される", "初代デスマンメディアbot運営者"]
+    }
+  },
+  {
+    "id": "nigorikin_z33",
+    "name": "ﾆｺﾞﾘキン【Z33欲しい】",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "不明",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "小5",
+      "followers": 264,
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["ちんこ"]
+    }
+  },
+  {
+    "id": "kotori_san_chui",
+    "name": "小鳥さん中尉",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "愛知県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年2月",
+      "followers": "3500人以上",
+      "hasYoutube": false,
+      "hasTiktok": "私用なら有",
+      "hasInstagram": "私用なら有",
+      "features": ["おぜう派幹部", "昔IRIAMで荒らしをしていた", "一応勉強垢", "とある好き"]
+    }
+  },
+  {
+    "id": "kani_kousen",
+    "name": "可児抗戦",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "千葉県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年1月",
+      "followers": 1300,
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["蟹"]
+    }
+  },
+  {
+    "id": "medakagani",
+    "name": "メダカガニ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "熊本県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2021年",
+      "followers": "1000人以上",
+      "hasYoutube": true,
+      "hasTiktok": "不明",
+      "hasInstagram": "不明",
+      "features": ["Aeを割った", "勇志国際高等学校卒業生", "幽霊光淫の作者", "音作者"]
+    }
+  },
+  {
+    "id": "matcha_mochi_zespar",
+    "name": "抹茶餅/Zespar",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "不明",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2023年12月",
+      "followers": 835,
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["一応ブルアカユーザー"]
+    }
+  },
+  {
+    "id": "jokin_mania",
+    "name": "除キン_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年8月",
+      "followers": "200人くらい",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["ヒカフワネタよくす、ゥ"]
+    }
+  },
+  {
+    "id": "cocoa_mania",
+    "name": "ココア_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "徳島県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年",
+      "followers": "290人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["あまりmania投稿していない"]
+    }
+  },
+  {
+    "id": "soda_float",
+    "name": "そーだふろーと",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "北海道",
+      "isHikamer": "生物ヒカマー・その他",
+      "hasSuspension": false,
+      "hikamerSince": "2023年のヒカニチブームごろから",
+      "followers": "3800人ぐらい",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["生物ヒカマー"]
+    }
+  },
+  {
+    "id": "shoikin",
+    "name": "所為キン",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "愛知県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年8月",
+      "followers": "530人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["自称善良納豆マー", "ヒカフワアンチ"]
+    }
+  },
+  {
+    "id": "hikamers_battle_royale_sequel",
+    "name": "ヒカマーズバトルロワイヤル続編",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "鹿児島県",
+      "isHikamer": "文化継承ヒカマー・創作ヒカマー",
+      "hasSuspension": "4回",
+      "hikamerSince": "2024年1月",
+      "followers": "200人弱",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["小説を書いている", "ヒカマニ文化のオワコン化を恐れている"]
+    }
+  },
+  {
+    "id": "inku_japan_official",
+    "name": "淫ク☆日本公式",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年7月",
+      "followers": "1400人",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": []
+    }
+  },
+  {
+    "id": "fruits_milk",
+    "name": "フルーツ牛乳",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "三重県",
+      "isHikamer": "最強系ヒカマー",
+      "hasSuspension": "4回",
+      "hikamerSince": "2022年4月",
+      "followers": "200人",
+      "hasYoutube": null,
+      "hasTiktok": null,
+      "hasInstagram": null,
+      "features": []
+    }
+  },
+  {
+    "id": "kakikukeko",
+    "name": "かきくけこ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "兵庫県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年5月",
+      "followers": "188人",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["滅多にツイートしない"]
+    }
+  },
+  {
+    "id": "fukushima_nia",
+    "name": "福島ニア",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "広島県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年1月",
+      "followers": "1300人くらい",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": null,
+      "features": []
+    }
+  },
+  {
+    "id": "spica",
+    "name": "Spica",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "三重県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年7月",
+      "followers": "200人弱",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["KYbot", "フブキアンチ", "すこん部の擬態をしてる"]
+    }
+  },
+  {
+    "id": "donmomotarou_bot",
+    "name": "ドンモモタロウbot",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "新潟県",
+      "isHikamer": "中立ヒカマー",
+      "hasSuspension": false,
+      "hikamerSince": "2025年5月",
+      "followers": "624人",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["ドンブラを見てない"]
+    }
+  },
+  {
+    "id": "ponekan",
+    "name": "ポネカン",
+    "attributes": {
+      "isActive": true,
+      "prefecture": null,
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年4月",
+      "followers": "700人",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["空気マー"]
+    }
+  },
+  {
+    "id": "hikaana_x_mania",
+    "name": "ヒカｱﾅ設X_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "北海道",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年1月",
+      "followers": "1660人以上",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["日曜日始まったbotの運営"]
+    }
+  },
+  {
+    "id": "yamamani",
+    "name": "ヤママニ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "神奈川県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2024年5月",
+      "followers": "700人越え",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["淫夢厨でもある"]
+    }
+  },
+  {
+    "id": "reimania",
+    "name": "れいまにあ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "京都府",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "hikamerSince": "2025年5月",
+      "followers": "約3100人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": []
+    }
+  },
+  {
+    "id": "usuha_freddy",
+    "name": "薄葉ふれでぃ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "和歌山県",
+      "isHikamer": "ブルアカ民ヒカマー",
+      "hasSuspension": false,
+      "hikamerSince": "2025年8月下旬",
+      "followers": "460人前後",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["ブルアカ民ヒカマー"]
+    }
+  },
+  {
+    "id": "tatsuta_gawa",
+    "name": "竜田川",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年",
+      "followers": "1170人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["うんちするもんちっち", "うんちっちがお気に入り"]
+    }
+  },
+  {
+    "id": "kagamani",
+    "name": "かがまに",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "新潟県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2025年8月",
+      "followers": "360人前後",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["納豆ご飯午後の紅茶漬けマニア"]
+    }
+  },
+  {
+    "id": "kanikin",
+    "name": "カニキン🦀",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "関東",
+      "isHikamer": "自称善良系ヒカマー",
+      "hasSuspension": false,
+      "hikamerSince": "2021年4月",
+      "followers": "200人前後",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["ちいかわよく知らない", "料理作るの好き", "呪術廻戦ファン"]
+    }
+  },
+  {
+    "id": "niku_amakarakuitame",
+    "name": "肉を甘辛く炒めたヤツ",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "千葉県",
+      "isHikamer": false,
+      "hasSuspension": false,
+      "hikamerSince": "ヒカマー違う",
+      "followers": "111人",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["政治系によくいる"]
+    }
+  },
+  {
+    "id": "tsubamani",
+    "name": "つばまに",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "不明",
+      "isHikamer": "ごみひかまー",
+      "hasSuspension": true,
+      "hikamerSince": "2025年",
+      "followers": "193人",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["ごみ"]
+    }
+  },
+  {
+    "id": "soviet_tv",
+    "name": "ソビエトTV",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "福岡県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "suspensionDetails": "３ヶ月間で18回",
+      "hikamerSince": "2025年7月",
+      "followers": "358人(最大)",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["反ヒカ", "ホロライブ好き", "荒らし", "にゃんこ大戦争", "ボトマー"]
+    }
+  },
+  {
+    "id": "mania_karorou",
+    "name": "MAniA_KaRoRou",
+    "attributes": {
+      "isActive": false,
+      "prefecture": "東北",
+      "isHikamer": false,
+      "hasSuspension": false,
+      "hikamerSince": "ヒカマー違う",
+      "followers": "不明",
+      "hasYoutube": true,
+      "hasTiktok": true,
+      "hasInstagram": false,
+      "features": ["とあるマイクラ鯖界隈で暴れてその界隈で空気読めない人の代表になった"]
+    }
+  },
+  {
+    "id": "donamani",
+    "name": "Donamani",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "石川県",
+      "isHikamer": true,
+      "hasSuspension": true,
+      "suspensionDetails": "15回",
+      "hikamerSince": "2023年5月",
+      "followers": "2200人",
+      "hasYoutube": false,
+      "hasTiktok": true,
+      "hasInstagram": true,
+      "features": ["小学生ヒカマー"]
+    }
+  },
+  {
+    "id": "onagai_mania_nau",
+    "name": "オナガイ_mania.nau",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "愛知県",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2020年",
+      "followers": "645人",
+      "hasYoutube": false,
+      "hasTiktok": false,
+      "hasInstagram": true,
+      "features": ["ネタツイ全部滑る", "居場所がナイ!!!"]
+    }
+  },
+  {
+    "id": "shimanto_mania",
+    "name": "シマント_mania",
+    "attributes": {
+      "isActive": true,
+      "prefecture": "東京都",
+      "isHikamer": true,
+      "hasSuspension": false,
+      "hikamerSince": "2023年",
+      "followers": "約1500人",
+      "hasYoutube": true,
+      "hasTiktok": false,
+      "hasInstagram": false,
+      "features": ["俺は魔人"]
+    }
+  }
+]
